@@ -11,8 +11,6 @@ chown -R root:root /usr/lib/kigrate /usr/lib/kigrate-socle /etc/nftables.conf
 chmod -R u=rwX,go=rX /usr/lib/kigrate /usr/lib/kigrate-socle
 chmod 644 /etc/nftables.conf
 chmod 755 /usr/lib/kigrate/askpass
-# aucun exécutable setuid ajouté au socle
-chmod u-s,g-s /usr/lib/openssh/ssh-keysign
 # contrôleur PVSCSI chargé au démarrage : les disques rattachés à chaud arrivent sur le bus 1 (module du noyau du socle)
 printf 'vmw_pvscsi\n' > /etc/modules-load.d/kigrate.conf
 # état de l'appli (persistant : disque de données, SOCLE_PERSISTE) ; droits remis à chaque démarrage par kigrate-premier
