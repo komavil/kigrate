@@ -1,0 +1,13 @@
+.local/
+dist/
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+# clés et secrets : jamais dans le dépôt
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*.asc
+secring.*

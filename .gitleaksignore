@@ -1,0 +1,12 @@
+# faux positif : clé privée factice (contenu « ZZZZ » / « YYYY ») du test du socle commun recopié dans l'appli, qui vérifie que
+# les différences de configuration masquent les secrets ; aucun secret (même entrée que socle-immuable/.gitleaksignore)
+b34fb5d4177d400eebaa5c18b6e00a4f9ccb360e:appliance/socle-immuable/tests/test_config_arret_demarrage.py:private-key:300
+appliance/socle-immuable/tests/test_config_arret_demarrage.py:private-key:300
+
+# faux positif : mots de passe factices des tests (« nouveau-exemple-56 », « motdepasse-long-1 »… ; variable de test), aucun secret
+660b9b69bf1e840f0899e69fb8d4f0f67714a343:tests/unit/test_reprise_administration.py:generic-api-key:102
+660b9b69bf1e840f0899e69fb8d4f0f67714a343:tests/unit/test_reprise_administration.py:generic-api-key:175
+660b9b69bf1e840f0899e69fb8d4f0f67714a343:tests/unit/test_reprise_administration.py:generic-api-key:183
+tests/unit/test_reprise_administration.py:generic-api-key:102
+tests/unit/test_reprise_administration.py:generic-api-key:175
+tests/unit/test_reprise_administration.py:generic-api-key:183

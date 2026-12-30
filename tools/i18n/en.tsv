@@ -1,0 +1,681 @@
+(déjà présentes)	(already present)
+(tout le plan)	(whole plan)
+0 : réplication à la demande seulement	0: on-demand replication only
+actif	active
+Action	Action
+active (génération {g})	active (generation {g})
+administrateur	administrator
+Administration	Administration
+Administration de	Administration of
+Adresse	Address
+Adresse	Address
+Afficher tous les objets de la source (sinon : ceux qu'utilisent les VM de {dc})	Show all source objects (otherwise: those used by the VMs of {dc})
+agent invité	guest agent
+agent invité indisponible	guest agent unavailable
+Ajouter	Add
+Ajouter le vCenter source et la plateforme cible.	Add the source vCenter and the target platform.
+Ajouter un nœud Proxmox	Add a Proxmox node
+Ajouter un nœud Proxmox VE	Add a Proxmox VE node
+Ajouter un vCenter	Add a vCenter
+ajouter une plateforme	add a platform
+Ajoutée le	Added on
+allumée	powered on
+annulation de bascule menée à son terme : source démarrée	rollback completed: source started
+Annulation de la bascule	Cutover rollback
+Annulation demandée.	Cancellation requested.
+Annulation du test	Test cancellation
+Annulation du test du plan	Plan test cancellation
+Annuler	Cancel
+Annuler l'opération	Cancel the operation
+Annuler la bascule	Roll back
+Annuler le test	Cancel test
+annulée	cancelled
+Appliance	Appliance
+Après la réussite des contrôles d'un palier	After the checks of a tier succeed
+arrêt	shutdown
+Arrêt	Downtime
+Arrêt (ping)	Downtime (ping)
+arrêt {s}	downtime {s}
+Arrêt, scripts, source après confirmation	Shutdown, scripts, source after confirmation
+Assistant	Wizard
+Assistant de migration	Migration wizard
+aucun	none
+Aucun disque libre sur le nœud cible.	No free disk on the target node.
+Aucun objet	No object
+Aucun plan	No plan
+Aucun rapport	No report
+Aucun résultat	No result
+Aucun élément	No item
+Aucun élément ne correspond au filtre.	No item matches the filter.
+Aucun élément.	No item.
+Aucune bascule	No cutover
+Aucune plateforme	No platform
+Aucune trace restante sur la destination (VM, volumes, pont, espace de noms).	Nothing left on the target (VM, volumes, bridge, namespace).
+Aucune VM choisie	No VM selected
+Bascule	Cutover
+bascule annulée	cutover rolled back
+Bascule du plan	Plan cutover
+bascule terminée	cutover completed
+Basculer	Cut over
+Basculée	Cut over
+Bus disque	Disk bus
+Ce stockage ne permet pas la réplication (ZFS ou LVM-thin requis).	This storage does not allow replication (ZFS or LVM-thin required).
+centre de données	datacenter
+Centre de données de la source	Source datacenter
+Chargement…	Loading…
+Chemin	Path
+Chiffré	Encrypted
+Chiffré sur l'appliance	Encrypted on the appliance
+Choisir	Choose
+Choisir au moins un disque.	Choose at least one disk.
+Choisir au moins une VM.	Choose at least one VM.
+Choisir d'abord un objet de la source (à gauche).	First choose a source object (on the left).
+Choisir la source et la destination.	Choose the source and the target.
+Choisir le centre de données de la source.	Choose the source datacenter.
+Choisir le fichier.	Choose the file.
+Choisir le vCenter source et la plateforme de destination (Proxmox VE, ou un autre vCenter pour une migration entre vCenter).	Choose the source vCenter and the target platform (Proxmox VE, or another vCenter for a cross vCenter migration).
+Choisir un datastore existant de la cible.	Choose an existing target datastore.
+Choisir une ou plusieurs VM, un dossier entier ou un pool de ressources. Le palier fixe l'ordre de bascule (palier 1 d'abord).	Choose one or more VMs, a whole folder or a resource pool. The tier sets the cutover order (tier 1 first).
+Cible	Target
+cible arrêtée	target stopped
+cible démarrée	target started
+cible démarrée avant l'interruption : bascule menée à son terme	target started before the interruption: cutover completed
+cible jamais démarrée : la source redémarre	target never started: the source restarts
+Cliquer un objet source puis un objet cible, ou glisser-déposer.	Click a source object then a target object, or drag and drop.
+Clé	Key
+Clé d'hôte SSH	SSH host key
+Clé d'hôte SSH :	SSH host key:
+Clé SSH publique de l'appliance (à placer dans /root/.ssh/authorized_keys des nœuds Proxmox si le mot de passe root n'est pas fourni) :	Appliance public SSH key (to put in /root/.ssh/authorized_keys of the Proxmox nodes if the root password is not given):
+Cocher des VM, un dossier ou un pool de ressources à gauche.	Tick VMs, a folder or a resource pool on the left.
+Code source	Source code
+Comparer avec les empreintes affichées par la plateforme avant de continuer : elles sont épinglées et vérifiées à chaque connexion.	Compare with the fingerprints shown by the platform before continuing: they are pinned and checked at every connection.
+complet	full
+Compte	Account
+Compte administrateur	Administrator account
+Compte de service	Service account
+Compte de service	Service account
+Compte invité	Guest account
+Compte invité (préparation des pilotes)	Guest account (driver preparation)
+Confirmation	Confirmation
+Confirmation de la migration	Migration confirmation
+Confirmation du plan	Plan confirmation
+Confirmation du retour	Rollback confirmation
+Confirmation du retour du plan	Plan rollback confirmation
+Confirmer	Confirm
+Confirmer la migration	Confirm migration
+Confirmer le retour	Confirm rollback
+Connexion	Sign in
+conserver éteinte, verrouillée et renommée	keep powered off, locked and renamed
+Contrôle	Check
+Contrôles	Checks
+Contrôles après démarrage (ping toujours fait)	Checks after boot (ping always done)
+Création du plan {n}	Creating plan {n}
+Créer	Create
+Créer l'équivalent sur la cible	Create the equivalent on the target
+Créer le plan et lancer	Create the plan and start
+Créer un stockage pour {n}	Create storage for {n}
+créée	created
+d'un point	a point
+Datastore	Datastore
+Datastores	Datastores
+Date	Date
+Dernière passe	Last pass
+Dernière passe inverse	Last reverse pass
+Dernière réplication	Last replication
+Destination	Target
+Deux plateformes sont nécessaires :	Two platforms are needed:
+disque	disk
+Disque de démarrage des VM Windows	Boot disk of Windows VMs
+Disques	Disks
+disques	disks
+Disques libres	Free disks
+Disques libres du nœud	Free disks of the node
+Disques à répliquer	Disks to replicate
+dossier	folder
+Dossiers	Folders
+Durée	Duration
+Durées d'arrêt mesurées	Measured downtimes
+Délai d'arrêt propre de la source (s)	Source clean shutdown timeout (s)
+Délai entre paliers	Delay between tiers
+Délai entre paliers (secondes)	Delay between tiers (seconds)
+Démarrage	Boot
+Déposer virtio-win-guest-tools.exe	Upload virtio-win-guest-tools.exe
+Dépôt	Repository
+dépôt	repository
+Détail	Details
+Empreinte SHA-256	SHA-256 fingerprint
+Empreinte SHA-256 du certificat présenté par {h} :	SHA-256 fingerprint of the certificate presented by {h}:
+en attente	pending
+En attente…	Waiting…
+en cours	running
+En test	In test
+en {d}	in {d}
+en échec	failed
+Envoyer	Upload
+Erreur	Error
+erreur	error
+Erreur :	Error:
+Erreur : 	Error: 
+ex. kigrate@vsphere.local ; privilèges : voir la documentation	e.g. kigrate@vsphere.local; privileges: see the documentation
+ex. lot-applis — minuscules, chiffres, « - », « . » ou « _ »	e.g. apps-batch — lowercase, digits, "-", "." or "_"
+ex. pve-cible — minuscules, chiffres, « - », « . » ou « _ »	e.g. pve-target — lowercase, digits, "-", "." or "_"
+ex. vcenter-source — minuscules, chiffres, « - », « . » ou « _ »	e.g. vcenter-source — lowercase, digits, "-", "." or "_"
+Fermer	Close
+Fermer le détail	Close the details
+Fichier présent	File present
+Filtrer la liste	Filter the list
+Forcer l'arrêt si l'arrêt propre échoue	Force power-off if clean shutdown fails
+Format	Format
+Groupes de VM migrées ensemble : paliers ordonnés, délais, scripts, contrôles. Chaque VM suit le cycle réplication → test → bascule → confirmation, avec retour possible.	Groups of VMs migrated together: ordered tiers, delays, scripts, checks. Each VM follows the cycle replication → test → cutover → confirmation, with rollback possible.
+HTTPS (code HTTP et certificat)	HTTPS (HTTP code and certificate)
+Identifiant	Username
+Ignorer	Ignore
+Ignorer (pas de correspondance)	Ignore (no mapping)
+ignoré	ignored
+ignorée	ignored
+incrémental	incremental
+Infrastructure	Infrastructure
+interruption du ping {s}	ping interruption {s}
+Intervalle	Interval
+Intervalle de réplication	Replication interval
+Intervalle de réplication (minutes)	Replication interval (minutes)
+Inventaire	Inventory
+Inventaire de {n}	Inventory of {n}
+Inventoriée	Inventoried
+invité préparé	guest prepared
+jeton {n}	token {n}
+L'assistant de migration crée un plan : réseaux, dossiers, pools, stockages, puis les VM.	The migration wizard creates a plan: networks, folders, pools, storage, then the VMs.
+L'intelligence artificielle est formidable, ne lui faites pas confiance.	Artificial intelligence is amazing, don't trust it.
+L'intelligence artificielle est formidable, ne lui faites pas confiance.	Artificial intelligence is amazing — don't trust it.
+L'opération continue en arrière-plan ; son état reste affiché sur la page de la migration.	The operation keeps running in the background; its state stays on the migration page.
+La destination est arrêtée ; ses écritures sont reportées sur la source, qui redémarre.	The target is stopped; its writes are carried back to the source, which restarts.
+La migration est définitive : la réplication inverse s'arrête et la source reste éteinte (ou est supprimée selon le plan).	The migration becomes final: reverse replication stops and the source stays powered off (or is deleted, per plan).
+La source est arrêtée proprement, verrouillée, puis la VM démarre sur la destination avec la même IP et la même MAC.	The source is shut down cleanly and locked, then the VM starts on the target with the same IP and MAC.
+La source et la destination doivent être différentes.	Source and target must be different.
+La source n'a aucun objet de ce type.	The source has no object of this type.
+La VM passe à chaud sur le vCenter de destination (hôte, pool, datastore et réseaux donnés par les correspondances), sans arrêt.	The VM moves live to the target vCenter (host, pool, datastore and networks from the mappings), with no downtime.
+Lancer la première réplication tout de suite	Start the first replication right away
+Langue	Language
+Le nom saisi ne correspond pas.	The name entered does not match.
+Le stockage est créé sur les disques choisis au moment de l'application du plan (page Résumé). Tout contenu de ces disques est effacé.	The storage is created on the chosen disks when the plan is applied (Summary page). Any content on these disks is erased.
+lecture de l'inventaire…	reading inventory…
+Lecture de l'inventaire…	Reading inventory…
+Lecture des empreintes…	Reading fingerprints…
+lecture seule	read-only
+Les durées d'arrêt sont mesurées à chaque bascule et à chaque retour.	Downtime is measured at every cutover and every rollback.
+Les objets « à créer » sont créés sur la destination au lancement.	Objects "to create" are created on the target at launch.
+Les rapports apparaissent après le premier test ou la première bascule.	Reports appear after the first test or the first cutover.
+Les vCenter et les nœuds Proxmox VE entre lesquels kigrate migre des VM. Chaque connexion vérifie les empreintes épinglées ; les secrets sont chiffrés sur l'appliance.	The vCenter Servers and Proxmox VE nodes kigrate migrates VMs between. Every connection checks the pinned fingerprints; secrets are encrypted on the appliance.
+libres	free
+Linux : VirtIO SCSI	Linux: VirtIO SCSI
+Lire et vérifier les empreintes d'abord.	Read and check the fingerprints first.
+Lire les empreintes	Read fingerprints
+liée	mapped
+Machine	Machine
+Menu	Menu
+Migration	Migration
+Migration d'une VM	VM migration
+Migration des machines virtuelles de VMware vSphere vers Proxmox VE et entre vCenter : réplication continue, test en réseau isolé, bascule mesurée, retour possible avec les écritures conservées.	Virtual machine migration from VMware vSphere to Proxmox VE and between vCenter Servers: continuous replication, isolated network tests, measured cutover, rollback that keeps the writes.
+Migrations	Migrations
+Migrer par vMotion	Migrate by vMotion
+Migrée	Migrated
+Mot de passe	Password
+mot de passe absent	password missing
+Mot de passe du compte invité	Guest account password
+Mot de passe root du nœud (facultatif)	Node root password (optional)
+mémoire	memory
+Méthode	Method
+Nom	Name
+Nom dans kigrate	Name in kigrate
+Nom DNS ou adresse IP	DNS name or IP address
+Nom du plan	Plan name
+Nom du plan invalide.	Invalid plan name.
+Nom du stockage	Storage name
+non	no
+non lié	not mapped
+Nœud	Node
+Objet	Object
+Objets sans correspondance : {l}	Objects without mapping: {l}
+on	on
+Options avancées	Advanced options
+Options et contrôles	Options and checks
+Opération	Operation
+Opération de plan	Plan operation
+Opération en cours :	Operation in progress:
+opération interrompue trouvée	interrupted operation found
+ou {d} jours	 or {d} days
+oui	yes
+Outils invités enregistrés.	Guest tools saved.
+Outils invités Windows	Windows guest tools
+Ouvrir	Open
+Ouvrir le plan	Open the plan
+Palier	Tier
+Palier {t}	Tier {t}
+palier {t}	tier {t}
+palier {t} : {l}	tier {t}: {l}
+Paliers	Tiers
+Par	By
+Par dossier	By folder
+Par pool de ressources	By resource pool
+par {x}	by {x}
+passe de retour finale (cible éteinte)	final reverse pass (target powered off)
+passe de retour à chaud	live reverse pass
+passe de réplication avant le test	replication pass before the test
+passe de réplication à chaud	live replication pass
+Passe finale	Final pass
+passe finale (source éteinte)	final pass (source powered off)
+Passes	Passes
+Passes directes	Forward passes
+placement sur la destination	placement on the target
+Plan	Plan
+Plan supprimé.	Plan deleted.
+plan {n} enregistré	plan {n} saved
+Plans	Plans
+Plans de migration	Migration plans
+Plateforme ajoutée ({v}).	Platform added ({v}).
+Plateforme retirée.	Platform removed.
+Plateformes	Platforms
+point	point
+points	points
+Ponts	Bridges
+pool de ressources	resource pool
+Pools	Pools
+Pools de ressources	Resource pools
+Port	Port
+Ports	Ports
+Ports TCP supplémentaires	Additional TCP ports
+post	after cutover
+pour confirmer	to confirm
+pre	before cutover
+première réplication lancée (session {s})	first replication started (session {s})
+proposé	suggested
+Précédent	Previous
+Préparation de l'invité	Guest preparation
+Préparation du plan	Plan preparation
+Préparer l'invité	Prepare guest
+Présentation	View
+Périmètre	Scope
+Quand	When
+Rapport de chaque opération : étapes horodatées, contrôles (ping, RDP, HTTPS, SSH, TCP), durées d'arrêt, traces restantes après une annulation.	Report of every operation: timestamped steps, checks (ping, RDP, HTTPS, SSH, TCP), downtime, leftovers after a cancellation.
+Rapports	Reports
+RDP (port 3389 et NLA, sans compte)	RDP (port 3389 and NLA, no account)
+Recommencer	Start over
+refusé	refused
+Refusé si une VM est en test ou basculée. Les VM répliquées restent sur la destination.	Refused if a VM is in test or cut over. Replicated VMs stay on the target.
+Relier chaque datastore à un stockage de la destination (ZFS ou LVM-thin pour la réplication), ou le créer sur un disque libre du nœud.	Map each datastore to a target storage (ZFS or LVM-thin for replication), or create it on a free disk of the node.
+Relier chaque réseau de la source à un réseau de la destination, ou demander sa création (même VLAN).	Map each source network to a target network, or have it created (same VLAN).
+Relier les dossiers de VM aux pools (Proxmox) ou dossiers (vCenter) de la destination, ou les créer.	Map VM folders to target pools (Proxmox) or folders (vCenter), or create them.
+Relier les pools de ressources de la source : réservations, limites et parts sont reportées sur l'équivalent créé.	Map source resource pools: reservations, limits and shares are carried over to the created equivalent.
+restauration	restore
+Retenir	Keep
+Retirer	Remove
+Retirer la plateforme	Remove the platform
+Retour	Rollback
+retour confirmé : réplication vers la cible reprise	rollback confirmed: replication to the target resumed
+Retour du plan	Plan rollback
+Revenue sur la source	Back on source
+RPO	RPO
+Réplication	Replication
+Réplication du plan	Plan replication
+réplication impossible	replication not possible
+Réplication inverse	Reverse replication
+Réplication inverse après la bascule (retour possible avec les écritures faites sur la cible)	Reverse replication after cutover (rollback keeps the writes made on the target)
+Réplication kigrate	kigrate replication
+Réplication kigrate (test, bascule, retour)	kigrate replication (test, cutover, rollback)
+Répliquer maintenant	Replicate now
+Répliquée	Replicated
+réseau isolé	isolated network
+Réseaux	Networks
+Réseaux (groupes de ports)	Networks (port groups)
+réserve {r}, limite {l}, parts {s}	reservation {r}, limit {l}, shares {s}
+Résultat	Result
+Résumé	Summary
+réussi	succeeded
+réussie	succeeded
+Saisir	Enter
+sans VLAN	no VLAN
+SATA (pilote de Windows, démarrage garanti)	SATA (Windows driver, boot guaranteed)
+sauvegarde	backup
+Script après bascule (sur l'appliance)	Post-cutover script (on the appliance)
+Script avant bascule (sur l'appliance)	Pre-cutover script (on the appliance)
+Se connecter	Sign in
+Sert une seule fois à déposer la clé SSH de l'appliance ; jamais enregistré. Vide si la clé est déjà dans /root/.ssh/authorized_keys.	Used once to install the appliance SSH key; never stored. Leave empty if the key is already in /root/.ssh/authorized_keys.
+Serveur	Server
+Service	Service
+Service rendu	Service back
+Service rendu (contrôles)	Service back (checks)
+Ses correspondances sont oubliées. Refusé si un plan l'utilise.	Its mappings are forgotten. Refused if a plan uses it.
+Session	Session
+session en cours	running session
+Sessions	Sessions
+SLA {s}	SLA {s}
+Snapshots avec quiescence (VMware Tools) pendant la réplication à chaud	Quiesced snapshots (VMware Tools) during live replication
+Source	Source
+Source (vCenter)	Source (vCenter)
+Source après confirmation	Source after confirmation
+source arrêtée proprement	source shut down cleanly
+source conservée éteinte, verrouillée et renommée	source kept powered off, locked and renamed
+source redémarrée	source restarted
+source redémarrée après l'échec de la bascule	source restarted after the failed cutover
+source supprimée	source deleted
+source verrouillée	source locked
+SSH (bannière)	SSH (banner)
+Stockages	Storage
+Suivant	Next
+Suivi	Monitoring
+Suivi impossible :	Tracking failed:
+Suivre	Follow
+Supprimer	Delete
+Supprimer la liaison	Remove the link
+Supprimer le plan	Delete the plan
+Système	System
+Sélection des VM	VM selection
+Taille	Size
+test annulé	test cancelled
+Test de migration	Migration test
+Test du plan	Plan test
+test en cours	test running
+Tester	Test
+texte de la licence	license text
+tous les {d} j	every {d} d
+Tout	All
+toutes les {f} h	every {f} h
+Type	Type
+Utilisateur	User
+UUID d'instance	Instance UUID
+vCenter de destination	Target vCenter
+vCenter source	Source vCenter
+Version	Version
+Version {v}	Version {v}
+VirtIO SCSI (pilote vioscsi installé par la préparation)	VirtIO SCSI (vioscsi driver installed by the preparation)
+virtio-win-guest-tools.exe (projet virtio-win, licence GPL / BSD) : pilotes VirtIO (disque vioscsi, réseau netkvm) et agent QEMU, installés dans les VM Windows pendant leur préparation. Le fichier est déposé par l'administrateur, depuis la version téléchargée du site du projet.	virtio-win-guest-tools.exe (virtio-win project, GPL / BSD licence): VirtIO drivers (vioscsi disk, netkvm network) and QEMU agent, installed in Windows VMs during their preparation. The administrator uploads the file, downloaded from the project site.
+VM	VM
+VM cible	Target VM
+VM de test	Test VM
+VM de test créée sur des clones des disques répliqués	test VM created on clones of the replicated disks
+VM de test démarrée	test VM started
+VM migrées	Migrated VMs
+vMotion du plan	Plan vMotion
+vMotion entre vCenter	Cross vCenter vMotion
+vMotion entre vCenter	vMotion between vCenter Servers
+vMotion entre vCenter (à chaud, sans arrêt)	Cross vCenter vMotion (live, no downtime)
+vMotion terminé	vMotion completed
+vérifié	verified
+Remis à la VM : compte propre à elle. Windows : administrateur local ; Linux : root	Handed to the VM: use an account of its own. Windows: local administrator; Linux: root
+{a} / {n} traités	{a} / {n} handled
+{n} liés, {c} à créer	{n} mapped, {c} to create
+{n} à créer sur la cible	{n} to create on the target
+à créer	to create
+à faire	to do
+à l'instant	just now
+échec	failed
+Étape {i} sur {n} · {t}	Step {i} of {n} · {t}
+État	State
+États	States
+éteinte	powered off
+étiquette + parts CPU	tag + CPU units
+— choisir la source d'abord —	— choose the source first —
+— choisir —	— choose —
+12 caractères minimum	At least 12 characters
+Activer	Enable
+Code d'enrôlement	Enrolment code
+Code à 6 chiffres affiché par l'application	6-digit code shown by the app
+Continuer	Continue
+Mot de passe actuel	Current password
+URI otpauth	otpauth URI
+Double authentification	Two-factor authentication
+Le compte administrateur existe déjà.	The administrator account already exists.
+Mises à jour	Updates
+Mon compte	My account
+Premier démarrage	First start
+activée	enabled
+désactivée	disabled
+À propos	About
+12 caractères minimum ; chiffrée sur l'appliance, jamais réaffichée. Sans elle, aucune restauration possible : la noter en lieu sûr.	At least 12 characters; encrypted on the appliance, never shown again. Without it no restore is possible: keep it somewhere safe.
+Afficher les fichiers de la destination	Show the destination's files
+Appliance d'origine	Source appliance
+Application	Application
+Aucun fichier	No file
+Aucun fichier .kbak sur la destination.	No .kbak file on the destination.
+Aucune destination réglée.	No destination set.
+Aucune sauvegarde kigrate sur {d}.	No kigrate backup on {d}.
+Ce fichier n'est pas une sauvegarde .kbak.	This file is not a .kbak backup.
+Celle choisie quand la sauvegarde a été réglée	The one chosen when the backup was set up
+Certificat HTTPS	HTTPS certificate
+Chaque sauvegarde, réglage, essai, téléchargement et restauration y est noté (et dans le journal du système).	Every backup, setting change, test, download and restore is logged here (and in the system journal).
+Chemin exporté par le serveur (NFS v3, sans montage sur l'appliance)	Path exported by the server (NFS v3, nothing mounted on the appliance)
+Chiffrement	Encryption
+Chiffré sur l'appliance, jamais réaffiché	Encrypted on the appliance, never shown again
+Confirmation de l'identité, exigée pour restaurer	Identity confirmation, required to restore
+Copie de l'état précédent	Copy of the previous state
+Correspondances	Mappings
+Créé le	Created on
+Dernier échec	Last failure
+Dernière réussite	Last success
+Dernière sauvegarde en échec ({d}) : {e}	Last backup failed ({d}): {e}
+Destination de la sauvegarde	Backup destination
+Destination joignable : écriture, lecture, liste et suppression réussies ({d}).	Destination reachable: write, read, list and delete succeeded ({d}).
+Domaine	Domain
+Dossier	Folder
+En-tête de sauvegarde illisible.	Unreadable backup header.
+Enregistrer	Save
+Enregistré (chiffré, jamais réaffiché) : laisser vide pour le garder	Saved (encrypted, never shown again): leave empty to keep it
+Enregistrée : laisser vide pour la garder.	Saved: leave empty to keep it.
+Envoi du fichier…	Uploading the file…
+Export NFS	NFS export
+Facultatif (compte de domaine Windows)	Optional (Windows domain account)
+Fichier	File
+Fichier .kbak chiffré qui remet l'appliance exactement dans son état : plateformes et leurs secrets, correspondances, plans, migrations et état de la réplication, rapports, historique des opérations, compte et double authentification, clé SSH, certificat.	Encrypted .kbak file that puts the appliance back exactly in its state: platforms and their secrets, mappings, plans, migrations and replication state, reports, operation history, account and two-factor authentication, SSH key, certificate.
+Fichier .kbak du poste	.kbak file from this computer
+Fichier de sauvegarde	Backup file
+Fichier de sauvegarde incomplet (tronqué).	Incomplete (truncated) backup file.
+Fichier envoyé	File uploaded
+Fichier rapatrié	File fetched
+Fichier rapatrié sur l'appliance.	File fetched to the appliance.
+Fichier vérifié : phrase de passe, intégrité (sha256 de chaque élément) et compatibilité.	File verified: passphrase, integrity (sha256 of each item) and compatibility.
+Fichiers de sauvegarde	Backup files
+Flux sortants : 445/TCP (SMB) ; 111/TCP puis 2049/TCP et le port mountd du serveur (NFS) ; 22/TCP (SFTP).	Outbound flows: 445/TCP (SMB); 111/TCP then 2049/TCP and the server's mountd port (NFS); 22/TCP (SFTP).
+Fréquence	Frequency
+Hebdomadaire	Weekly
+Heure (heure de l'appliance)	Time (appliance time)
+Inclure les outils invités Windows (virtio-win-guest-tools.exe)	Include the Windows guest tools (virtio-win-guest-tools.exe)
+Jour	Day
+Journal	Log
+Journal vide	Empty log
+L'état actuel de l'appliance est remplacé par celui du fichier (plateformes, plans, migrations, rapports, comptes, secrets). Une copie de l'état actuel est faite d'abord sur l'appliance (fichier « avant-restauration »). Le service redémarre ensuite : se reconnecter avec le compte de la sauvegarde.	The current state of the appliance is replaced by the file's (platforms, plans, migrations, reports, accounts, secrets). A copy of the current state is made on the appliance first ("avant-restauration" file). The service then restarts: sign in again with the backup's account.
+L'état de la sauvegarde est restauré ; le service redémarre. Se connecter avec le compte de la sauvegarde.	The backup's state is restored; the service restarts. Sign in with the backup's account.
+La configuration décrit une installation (réglages choisis au déploiement : propriétés OVF). La sauvegarde de l'application contient tout l'état de l'appliance et sert à la reconstruire à l'identique, par exemple sur une OVA neuve depuis son assistant de premier démarrage.	The configuration describes an installation (settings chosen at deployment: OVF properties). The application backup holds the whole state of the appliance and rebuilds it identically, for instance on a fresh OVA from its first-start wizard.
+La sauvegarde de l'application n'est pas le fichier de configuration : elle contient tout l'état de l'appliance pour la reconstruire à l'identique.	The application backup is not the configuration file: it holds the whole state of the appliance to rebuild it identically.
+Lancement	Start
+Le fichier est créé sur l'appliance puis envoyé sur la destination ; les plus anciens au-delà de la rétention y sont supprimés.	The file is created on the appliance then sent to the destination; the oldest ones beyond the retention are deleted there.
+Les deux phrases diffèrent.	The two passphrases differ.
+Les fichiers créés ici, envoyés depuis le poste ou rapatriés de la destination apparaissent ici.	Files created here, uploaded from a computer or fetched from the destination appear here.
+Lister les sauvegardes	List the backups
+Mot de passe de la destination effacé.	Destination password erased.
+Nom de fichier de sauvegarde invalide.	Invalid backup file name.
+Nom du partage, sans chemin	Share name, without a path
+Nom ou adresse IP	Name or IP address
+Nouvelle appliance, ou remplacement d'une appliance kigrate dont un fichier de sauvegarde (.kbak) existe ? La restauration reprend tout son état : plateformes, plans, migrations, rapports, compte administrateur.	New appliance, or replacement of a kigrate appliance that has a backup file (.kbak)? The restore brings back its whole state: platforms, plans, migrations, reports, administrator account.
+Nouvelle installation	New installation
+OK	OK
+Origine	Origin
+Oublier le mot de passe	Forget the password
+Partage	Share
+Partage de sauvegarde (SMB, NFS, SFTP)	Backup share (SMB, NFS, SFTP)
+Phrase de passe	Passphrase
+Phrase de passe de la sauvegarde	Backup passphrase
+Phrase de passe incorrecte, ou fichier altéré.	Wrong passphrase, or the file was altered.
+Planification	Schedule
+Planifier la sauvegarde	Schedule the backup
+Plus tard	Later
+Port SSH	SSH port
+Prochaine sauvegarde	Next backup
+Quotidienne	Daily
+Rapatrier	Fetch
+Restauration	Restore
+Restauration terminée	Restore complete
+Restaurer	Restore
+Restaurer une sauvegarde	Restore a backup
+Restaurer une sauvegarde de l'application (fichier .kbak d'une autre appliance kigrate) pour retrouver plateformes, plans, migrations et rapports, ou planifier la sauvegarde de celle-ci (quotidienne à 02:00 par défaut, modifiable).	Restore an application backup (.kbak file of another kigrate appliance) to get platforms, plans, migrations and reports back, or schedule the backup of this one (daily at 02:00 by default, adjustable).
+Reçu : {n} ({a} {v}, {h}, {d}).	Received: {n} ({a} {v}, {h}, {d}).
+Réglages	Settings
+Réglages enregistrés.	Settings saved.
+Rétention (fichiers)	Retention (files)
+SMB 2/3 (partage Windows, NAS)	SMB 2/3 (Windows share, NAS)
+Sauvegarde	Backup
+Sauvegarde de l'application	Application backup
+Sauvegarde en cours	Backup running
+Sauvegarde planifiée	Scheduled backup
+Sauvegarde ≠ configuration.	Backup ≠ configuration.
+Sauvegarder maintenant	Back up now
+Sauvegarder sur l'appliance	Back up on the appliance
+Sauvegardes sur {d}	Backups on {d}
+Sous-dossier créé s'il manque	Subfolder, created if missing
+Suppression	Deletion
+Supprimer le fichier	Delete the file
+Sur l'appliance	On the appliance
+Sur la destination	On the destination
+Test de la destination	Destination test
+Tester la destination	Test the destination
+Téléchargement	Download
+Télécharger	Download
+Une sauvegarde de l'application est déjà en cours.	An application backup is already running.
+Vérification…	Verifying…
+Vérifier le fichier	Verify the file
+Vérifier le fichier d'abord.	Verify the file first.
+active	active
+assistant	wizard
+celui de cette appliance (adresse différente)	this appliance's own (different address)
+créé ici	created here
+dernière réussite le {d}	last success on {d}
+dimanche	Sunday
+double authentification	two-factor authentication
+en échec le {d} — {e}	failed on {d} — {e}
+enregistrée	saved
+envoyé ou rapatrié	uploaded or fetched
+fichier de sauvegarde inconnu	unknown backup file
+jamais	never
+jeudi	Thursday
+lundi	Monday
+mardi	Tuesday
+mercredi	Wednesday
+non planifiée	not scheduled
+planificateur	scheduler
+planifiée, aucune encore réussie	scheduled, none succeeded yet
+prochaine le {d}	next on {d}
+restauré	restored
+samedi	Saturday
+sur l'appliance	on the appliance
+vendredi	Friday
+{d} · {f} ({t}) · {dest}	{d} · {f} ({t}) · {dest}
+{n} fichiers, {t}	{n} files, {t}
+Éléments	Items
+État restauré depuis {n}. Le service redémarre : se reconnecter dans quelques secondes.	State restored from {n}. The service restarts: sign in again in a few seconds.
+à choisir dans les réglages	to be chosen in the settings
+Les noms et logos cités sont des marques de leurs propriétaires respectifs ; logos Simple Icons, CC0.	Names and logos shown are trademarks of their respective owners; logos from Simple Icons, CC0.
+Système immuable	Immutable system
+Mise à jour	Update
+Configuration	Configuration
+Maintenance	Maintenance
+tous les jours	every day
+options {a}	options {a}
+UUID {a} au lieu de {b}	UUID {a} instead of {b}
+chargeur {a}	boot loader {a}
+fichier inattendu : {a}	unexpected file: {a}
+Copier	Copy
+saine	healthy
+à l'essai	on trial
+conforme	compliant
+écart	mismatch
+sain	clean
+code {n}	code {n}
+Partition de configuration	Configuration partition
+absente	missing
+version {n}	version {n}
+signée	signed
+planifié	scheduled
+demandé	on request
+ouvert	open
+fermé	closed
+Partition	Partition
+Contenu	Content
+libre	free
+en service	in use
+démarrée	booted
+Contrôle d'intégrité	Integrity check
+Entrée	Entry
+Redémarrer	Restart
+terminée	finished
+en échec ({r})	failed ({r})
+Motif	Reason
+Réglage	Setting
+Signature	Signature
+valide	valid
+refusée	refused
+Voir	View
+redémarrage	restart
+Alerte	Alert
+disque de données	data disk
+identique	identical
+premier démarrage	first boot
+partition de configuration absente	configuration partition missing
+fichier trop gros	file too large
+erreur inconnue	unknown error
+Gravité	Severity
+Sécurité	Security
+correctif publié	fix published
+dernier contrôle	last check
+démarrage en échec	boot failed
+non concerné	not affected
+non évaluée	not rated
+précédente	previous
+Socle	Base image
+Faille	Vulnerability
+Paquet	Package
+sans correctif	no fix
+courante	current
+inconnue	unknown
+Image	Image
+Serveur syslog	Syslog server
+critique	critical
+haute	high
+moyenne	medium
+basse	low
+Bascule mesurée	Measured cutover
+Retour sur la source sans perte	Lossless return to the source
+Réplication pendant que la VM tourne	Replication while the VM runs
+Test en réseau isolé	Test in an isolated network
+Migration des machines virtuelles de VMware vSphere vers Proxmox VE et entre vCenter. Les noms et logos cités sont des marques de leurs propriétaires respectifs ; logos Simple Icons, CC0.	Migration of virtual machines from VMware vSphere to Proxmox VE and between vCenters. Names and logos mentioned are trademarks of their respective owners; logos by Simple Icons, CC0.
+La destination a changé : ressaisissez son mot de passe, ou effacez-le.	The destination has changed: enter its password again, or clear it.
+Double authentification (TOTP)	Two-factor authentication (TOTP)
+Seul compte de kigrate : il administre l'appliance et ses migrations.	The only kigrate account: it administers the appliance and its migrations.
+Un seul compte, l'administrateur. Mot de passe et double authentification : Mon compte.	A single account, the administrator. Password and two-factor authentication: My account.
+compte unique, double authentification facultative	single account, two-factor optional
+Code à 6 chiffres d'une application d'authentification, demandé après le mot de passe. Il s'active et se retire dans Mon compte.	6-digit code from an authenticator app, asked after the password. Turn it on or off in My account.
+Calcul de l'empreinte…	Computing the fingerprint…
+Empreinte du fichier choisi	Fingerprint of the chosen file
+Choisir le fichier et attendre son empreinte.	Choose the file and wait for its fingerprint.
+fichier trop gros ({n} Mio au plus)	file too large ({n} MiB at most)
+Ce fichier est exécuté en administrateur dans les VM Windows : le comparer à l'empreinte du fichier téléchargé. 512 Mio au plus.	This file runs as administrator in the Windows VMs: compare it with the fingerprint of the file you downloaded. 512 MiB at most.
+envoi non confirmé, ou confirmation expirée : recommencer	upload not confirmed, or confirmation expired: start again
+un envoi des outils invités est déjà en cours	a guest tools upload is already running
+le fichier reçu n'a pas l'empreinte annoncée	the received file does not match the announced fingerprint
+envoi coupé	upload interrupted
+Mise en service	Putting into service
+Reprendre l'opération	Resume the operation
+Reprise après interruption	Recovery after an interruption
+opération arrêtée sans fin enregistrée	operation stopped, its end was not recorded
+serveur injoignable :	server unreachable:
+Se reconnecter	Sign in again
+pont VLAN aware	VLAN-aware bridge
+ex. 1433, 8080	e.g. 1433, 8080
+ERREUR :	ERROR:
+Traces restantes : {l}	Remaining leftovers: {l}
+Jeton d'API (identifiant)	API token (ID)
+ex. root@pam!kigrate (pveum user token add root@pam kigrate --privsep 0)	e.g. root@pam!kigrate (pveum user token add root@pam kigrate --privsep 0)
+Jeton d'API (valeur)	API token (value)
+serveur injoignable	server unreachable
+pont	bridge
+stockage	storage
+supprimer	delete
+secours	rescue

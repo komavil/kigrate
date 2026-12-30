@@ -1,0 +1,264 @@
+clé locale {} absente ou invalide	local key {} missing or invalid
+sauvegarde planifiée réglée au premier démarrage	scheduled backup set at first boot
+fichier trop gros ({} Mio au plus)	file too large ({} MiB at most)
+lancement	start
+vers la destination	to the destination
+{} ; rétention {}{}{}	{}; retention {}{}{}
+; mot de passe de la destination changé	; destination password changed
+; phrase de passe changée	; passphrase changed
+planifiée {} {}	scheduled {} {}
+{} ({} octets) envoyé par le navigateur	{} ({} bytes) sent by the browser
+suppression	deletion
+plateforme inconnue	unknown platform
+plateforme utilisée par un plan	platform used by a plan
+source : un vCenter est attendu	source: a vCenter is expected
+vMotion : la cible doit être un vCenter	vMotion: the target must be a vCenter
+source et cible identiques	source and target are identical
+plan existant	plan already exists
+VM en test ou basculées : {} (annuler ou confirmer d'abord)	VMs under test or cut over: {} (roll back or confirm first)
+VM en test ou basculée	VM under test or cut over
+opération inconnue	unknown operation
+une opération est déjà en cours pour cette VM	an operation is already running for this VM
+une opération est déjà en cours pour ce plan	an operation is already running for this plan
+session inconnue	unknown session
+texte de la licence absent	licence text missing
+interface absente	interface missing
+connexion à {} impossible : {}	connection to {} impossible: {}
+{} : ré-authentification refusée	{}: re-authentication refused
+ré-authentification refusée	re-authentication refused
+exécutable Windows attendu (virtio-win-guest-tools.exe)	Windows executable expected (virtio-win-guest-tools.exe)
+connexion fermée pendant TLS	connection closed during TLS
+connexion refusée	connection refused
+clé locale {} invalide	invalid local key {}
+retour	rollback
+VM cible {} ({}) créée sur {}, stockage {}	target VM {} ({}) created on {}, storage {}
+désactivation du CBT	disabling CBT
+activation du CBT	enabling CBT
+aucune réplication dans l'état {}	no replication in state {}
+réseau {} absent de l'hôte de destination {}	network {} missing from destination host {}
+migration {} inconnue	unknown migration {}
+plateforme {} inconnue	unknown platform {}
+aucun stockage cible pour le datastore {} (page Stockages de l'assistant)	no target storage for datastore {} (Storage page of the wizard)
+aucun réseau cible pour {} (page Réseaux de l'assistant)	no target network for {} (Networks page of the wizard)
+VMID {} déjà utilisé sur la cible	VMID {} already used on the target
+stockage {} de type {} : la réplication exige zfspool ou lvmthin	storage {} of type {}: replication requires zfspool or lvmthin
+réplication inverse refusée : la source est allumée	reverse replication refused: the source is powered on
+démarrage de la cible refusé : la source {} est {}	target start refused: source {} is {}
+préparation : la VM source doit être allumée (VMware Tools)	preparation: the source VM must be powered on (VMware Tools)
+compte invité absent du plan (préparation de l'invité)	guest account missing from the plan (guest preparation)
+test impossible dans l'état {}	test impossible in state {}
+adresse IP de la VM inconnue : préparer l'invité avant le test	IP address of the VM unknown: prepare the guest before the test
+aucun test en cours	no test running
+annulation incomplète : {}	incomplete rollback: {}
+cible {} allumée hors de kigrate : source non démarrée. Éteindre la cible dans Proxmox, puis « Reprendre l'opération »	target {} powered on outside kigrate: source not started. Shut down the target in Proxmox, then "Resume the operation"
+bascule impossible dans l'état {}	cutover impossible in state {}
+invité non préparé : lancer la préparation	guest not prepared: run the preparation
+annulation de bascule impossible dans l'état {}	cutover rollback impossible in state {}
+aucun retour à confirmer	no failback to confirm
+confirmation impossible dans l'état {}	confirmation impossible in state {}
+suppression de la source	deleting the source
+vMotion : la destination doit être un vCenter	vMotion: the destination must be a vCenter
+vMotion impossible dans l'état {}	vMotion impossible in state {}
+aucune opération interrompue à reprendre	no interrupted operation to resume
+opération inconnue {}	unknown operation {}
+source non vSphere : non prise en charge par ce cycle	non-vSphere source: not supported by this cycle
+création incomplète : VM cible {} supprimée	incomplete creation: target VM {} deleted
+{} : {} Mio ({} Mio de zéros) en {} s ({} Mio/s){}	{}: {} MiB ({} MiB of zeros) in {} s ({} MiB/s){}
+— copie complète	— full copy
+zones allouées de la source illisibles ({})	allocated areas of the source unreadable ({})
+retour {} : {} Mio en {} s	rollback {}: {} MiB in {} s
+démarrage de la source refusé : la cible {} est {}	source start refused: target {} is {}
+état de la cible illisible : {}	state of the target unreadable: {}
+verrou de la cible : {}	target lock: {}
+instantané de génération 0 : {}	generation 0 snapshot: {}
+bascule interrompue avant le démarrage de la cible ({}) : retour à la source	cutover interrupted before the target was started ({}): back to the source
+la cible ne s'est pas arrêtée	the target did not stop
+renommage de la source	renaming the source
+empreinte du certificat du vCenter de destination changée	certificate fingerprint of the destination vCenter changed
+aucun hôte de destination connecté	no destination host connected
+annulation de bascule interrompue avant la fin de la copie de retour. {}	cutover rollback interrupted before the end of the copy back. {}
+{} : disque ajouté à la source après la première copie	{}: disk added to the source after the first copy
+script {} en échec ({})	script {} failed ({})
+opération {} interrompue : « Reprendre l'opération » d'abord	operation {} interrupted: "Resume the operation" first
+la cible (VM {}) a démarré puis s'est arrêtée : elle peut porter des données plus récentes que la source. Rien n'est démarré. Démarrer la cible dans Proxmox, puis « Reprendre l'opération » : la bascule est menée à son terme (elle peut ensuite être annulée)	the target (VM {}) started and then stopped: it may hold more recent data than the source. Nothing is started. Start the target in Proxmox, then "Resume the operation": the cutover is completed (it can be rolled back afterwards)
+opération interrompue inconnue : {}	unknown interrupted operation: {}
+{} impossible dans l'état {}	{} impossible in state {}
+{} : suivi CBT inutilisable ({}) : copie complète	{}: CBT tracking unusable ({}): full copy
+{} : zones allouées illisibles ({})	{}: allocated areas unreadable ({})
+{} : zones allouées de la source inconnues, zones libérées remises à zéro	{}: allocated areas of the source unknown, freed areas zeroed
+script {} dans l'invité en échec ({})	script {} in the guest failed ({})
+Linux : initramfs VirtIO, qemu-guest-agent, EFI de secours, noms d'interface par MAC	Linux: VirtIO initramfs, qemu-guest-agent, fallback EFI, interface names by MAC
+Windows : virtio-win, vioscsi au démarrage, tâche kigrate-plateforme	Windows: virtio-win, vioscsi at boot, kigrate-plateforme task
+préparation Linux en échec ({}) : {}	Linux preparation failed ({}): {}
+{} : VMware Tools non démarrés	{}: VMware Tools not running
+virtio-win-guest-tools.exe absent de l'appliance ({}) : le déposer depuis Administration › Outils invités	virtio-win-guest-tools.exe missing from the appliance ({}): upload it from Administration › Guest tools
+préparation Windows en échec ({}) : {}	Windows preparation failed ({}): {}
+VM {} : qemu-guest-agent ne répond pas après {} s	VM {}: qemu-guest-agent does not answer after {} s
+VM de l'appliance introuvable dans vCenter (UUID BIOS)	appliance VM not found in vCenter (BIOS UUID)
+contrôleur SCSI de lecture	SCSI read controller
+contrôleur SCSI de lecture absent	SCSI read controller missing
+{} rattaché à l'appliance en {} ({})	{} attached to the appliance in {} ({})
+écriture	write
+lecture	read
+{} détaché de l'appliance	{} detached from the appliance
+hot-add indisponible dans l'image Docker : réplication par l'appliance (OVA)	hot-add unavailable in the Docker image: use the appliance (OVA) for replication
+{} : UUID de disque absent	{}: disk UUID missing
+disk.EnableUUID=TRUE absent de la configuration de l'appliance : Linux ne verrait pas l'identifiant des disques rattachés (paramètre posé par l'OVA ; à ajouter, appliance éteinte, si elle a été construite autrement)	disk.EnableUUID=TRUE missing from the appliance configuration: Linux would not see the identifier of attached disks (parameter set by the OVA; to be added, appliance powered off, if it was built another way)
+{} : un disque de même UUID est déjà rattaché à l'appliance ({})	{}: a disk with the same UUID is already attached to the appliance ({})
+{} : le datastore {} n'est pas visible de l'hôte de l'appliance ({}) ; déployer l'appliance sur un hôte qui le voit	{}: datastore {} is not visible from the appliance's host ({}); deploy the appliance on a host that sees it
+rattachement de {}	attaching {}
+{} : disque d'une appliance kigrate (étiquettes {}) : refusé (même disposition que le disque de cette appliance)	{}: disk of a kigrate appliance (labels {}): refused (same layout as this appliance's disk)
+UUID de l'appliance illisible (/sys/class/dmi/id/product_uuid)	appliance UUID unreadable (/sys/class/dmi/id/product_uuid)
+plus de place sur le contrôleur de lecture de l'appliance	no room left on the appliance's read controller
+disque rattaché introuvable dans la configuration de l'appliance	attached disk not found in the appliance configuration
+{} rattaché mais non vu par Linux ({})	{} attached but not seen by Linux ({})
+détachement de {}	detaching {}
+type de correspondance inconnu : {}	unknown mapping type: {}
+configuration SDN appliquée	SDN configuration applied
+plateforme {} ({}) déjà enregistrée	platform {} ({}) already registered
+dossier {} créé	folder {} created
+pont {} créé	bridge {} created
+zone SDN VLAN {} sur {} créée	SDN VLAN zone {} on {} created
+VNet {} (VLAN {}) créé pour {}	VNet {} (VLAN {}) created for {}
+pool de ressources {} créé	resource pool {} created
+empreinte SSH du nœud requise	SSH fingerprint of the node required
+pont {} passé en « VLAN aware »	bridge {} switched to "VLAN aware"
+pool {} créé	pool {} created
+groupe de ports {} (VLAN {}) créé	port group {} (VLAN {}) created
+stockage {} ({}) créé sur {}	storage {} ({}) created on {}
+aucun disque libre choisi	no free disk selected
+type de stockage {} non pris en charge	storage type {} not supported
+type de session inconnu : {}	unknown session type: {}
+service redémarré pendant la session	service restarted during the session
+archivé	archived
+plan {} inconnu	unknown plan {}
+ip : adresse IPv4 attendue	ip: IPv4 address expected
+vmid : nombre de 100 à 999999999 attendu	vmid: number from 100 to 999999999 expected
+palier {} : {} de {}	tier {}: {} of {}
+{} en échec pour : {}	{} failed for: {}
+palier {} en échec : paliers suivants non lancés	tier {} failed: next tiers not started
+délai entre paliers : {} s	delay between tiers: {} s
+port {} invalide	invalid port {}
+{} : délai dépassé	{}: timed out
+application du réseau ({})	applying the network ({})
+application du SDN	applying the SDN
+création de la VM {}	creating VM {}
+configuration de la VM {}	configuring VM {}
+démarrage de {}	starting {}
+arrêt de {}	stopping {}
+arrêt propre de {}	clean shutdown of {}
+pause de {}	pausing {}
+reprise de {}	resuming {}
+suppression de {}	deleting {}
+exécution dans l'invité : délai dépassé	execution in the guest: timed out
+stockage {} de type {} non pris en charge (zfspool, lvmthin)	storage {} of type {} not supported (zfspool, lvmthin)
+jeton d'API de {} absent	API token of {} missing
+certificat de {} inattendu ({}) : connexion refusée	unexpected certificate for {} ({}): connection refused
+exécution dans l'invité : {} {}	execution in the guest: {} {}
+stockage {} absent du nœud {}	storage {} missing from node {}
+exécution dans l'invité : agent redémarré pendant la commande ({})	execution in the guest: agent restarted during the command ({})
+{} (version {}, {}, {}) ; état précédent : {} ; certificat {}	{} (version {}, {}, {}); previous state: {}; certificate {}
+collecte de l'état et chiffrement	collecting the state and encrypting
+fichier {} ({} octets, sha256 {}…)	file {} ({} bytes, sha256 {}…)
+restauration de la sauvegarde de l	restore of the backup of
+phrase de passe absente	passphrase missing
+envoi vers {}	sending to {}
+rétention ({} fichiers) : {}	retention ({} files): {}
+rien à supprimer	nothing to delete
+objet attendu	object expected
+domaine invalide	invalid domain
+IPv4 attendue	IPv4 expected
+nom d'hôte	host name
+fichier inattendu : {}	unexpected file: {}
+réglages : {} : objet attendu	settings: {}: object expected
+{} : aucune clé d'hôte SSH ed25519 ({})	{}: no ed25519 SSH host key ({})
+{} : clé d'hôte {} différente de l'empreinte attendue {}	{}: host key {} differs from the expected fingerprint {}
+{} : « {} » a échoué ({}) : {}	{}: "{}" failed ({}): {}
+{} : dépôt de la clé refusé ({})	{}: key installation refused ({})
+écriture sur {} en échec ({}) : {}	write to {} failed ({}): {}
+empreinte du transfert différente ({} reçu, {} envoyé)	transfer hash mismatch ({} received, {} sent)
+lecture sur {} en échec : {}	read from {} failed: {}
+empreinte du transfert différente ({} annoncé, {} reçu)	transfer hash mismatch ({} announced, {} received)
+écriture sur {} interrompue : {}	write to {} interrupted: {}
+écriture sur {} : réponse de l'agent absente	write to {}: no answer from the agent
+lecture sur {} : empreinte de l'agent absente	read from {}: agent hash missing
+transfert annulé	transfer cancelled
+aucune empreinte épinglée pour {} : connexion refusée	no pinned fingerprint for {}: connection refused
+certificat de {} différent de l'empreinte épinglée : connexion refusée	certificate of {} differs from the pinned fingerprint: connection refused
+adresse refusée : {}	address refused: {}
+certificat de l'hôte {} absent de vCenter : transfert refusé	certificate of host {} missing from vCenter: transfer refused
+certificat de {} inattendu ({}, épinglé {}) : connexion refusée	unexpected certificate for {} ({}, pinned {}): connection refused
+suppression du snapshot	deleting the snapshot
+note de la VM	VM note
+vMotion vers {} lancé	vMotion to {} started
+commande invitée {} : délai dépassé	guest command {}: timed out
+mot de passe du vCenter {} absent	password of vCenter {} missing
+VM {} introuvable dans vCenter	VM {} not found in vCenter
+paramètre REST non pris en charge : {}	unsupported REST parameter: {}
+cartes réseau	network adapters
+envoi vers l'invité refusé ({})	upload to the guest refused ({})
+lecture depuis l'invité refusée ({})	read from the guest refused ({})
+identifiants refusés par {}	credentials refused by {}
+vCenter {} injoignable : {}	vCenter {} unreachable: {}
+objet {} introuvable dans vCenter	object {} not found in vCenter
+session REST refusée ({})	REST session refused ({})
+VMware Tools absents : arrêt forcé (politique du plan)	VMware Tools missing: forced stop (plan policy)
+arrêt propre non terminé après {} s : arrêt forcé (politique du plan)	clean shutdown not finished after {} s: forced stop (plan policy)
+{} : réponse trop grosse	{}: response too large
+{} : VMware Tools absents, arrêt propre impossible	{}: VMware Tools missing, clean shutdown impossible
+{} : arrêt propre non terminé après {} s	{}: clean shutdown not finished after {} s
+Mot de passe et double authentification (TOTP) du compte administrateur.	Password and two-factor authentication (TOTP) of the administrator account.
+aucune réponse	no answer
+port ouvert ({} ms)	port open ({} ms)
+aucune bannière	no banner
+HTTP {}, certificat « {} » jusqu'au {}{}	HTTP {}, certificate "{}" until {}{}
+port fermé ou filtré ({})	port closed or filtered ({})
+réponse X.224 invalide	invalid X.224 response
+négociation refusée (code {})	negotiation refused (code {})
+RDP répond, NLA non proposé	RDP answers, NLA not offered
+Migrée par kigrate depuis {} ({}, {})	Migrated by kigrate from {} ({}, {})
+adresse IP de la VM inconnue	IP address of the VM unknown
+pool de même chemin	pool with the same path
+même VLAN {}	same VLAN {}
+échec : {}	failed: {}
+réseau sans VLAN → pont principal	network without VLAN → main bridge
+VLAN {} absent de la cible	VLAN {} missing on the target
+échec : datastore vSphere à choisir parmi les existants	failed: vSphere datastore to be chosen among the existing ones
+répliquée {}	replicated {}
+base ou clé maîtresse absente	database or master key missing
+segment NSX : non transposable automatiquement	NSX segment: cannot be converted automatically
+options invalides : {}	invalid options: {}
+réponse CredSSP mal formée	malformed CredSSP response
+réponse CredSSP trop grosse	CredSSP response too large
+réponse CredSSP sans défi ni code d'erreur	CredSSP response without a challenge or an error code
+RDP répond, NLA (CredSSP) en service	RDP answers, NLA (CredSSP) working
+RDP répond, NLA exigé ; connexion fermée par le serveur au début de l'authentification (NTLM désactivé ?) : NLA non vérifié	RDP answers, NLA required; connection closed by the server at the start of authentication (NTLM disabled?): NLA not verified
+aucune adresse IPv4 connue : coupure et contrôles non mesurés	no known IPv4 address: interruption and checks not measured
+préparation Windows : relevé du réseau absent du journal	Windows preparation: network settings missing from the log
+un lien, une jonction ou un fichier est à sa place ou dedans ; à vérifier puis à supprimer dans la machine	a link, a junction or a file is in its place or inside it; check it, then delete it in the machine
+il appartient à un compte sans droit d'administration ; à vérifier puis à supprimer dans la machine	it belongs to an account without administrator rights; check it, then delete it in the machine
+il contient un élément inattendu ou créé par un autre compte ; à vérifier puis à supprimer dans la machine	it contains an unexpected item or one created by another account; check it, then delete it in the machine
+PowerShell est restreint par une stratégie de la machine (mode de langage contraint)	PowerShell is restricted by a policy of the machine (constrained language mode)
+création impossible (compte sans droits d'administration élevés, ou dossier en cours d'utilisation)	cannot be created (account without elevated administrator rights, or folder in use)
+dossier {} refusé : {}	folder {} rejected: {}
+dossier {} refusé (code {}) : compte root attendu, et un vrai dossier à cet endroit	folder {} rejected (code {}): the root account is required, and a real folder at this location
+préparation Windows : résultat absent du journal : {}	Windows preparation: result missing from the log: {}
+journal de l'invité : {} dernières lignes sur {}	guest log: last {} lines of {}
+certificat différent de l'empreinte épinglée	certificate different from the pinned fingerprint
+réponse du nœud trop grosse (plus de {} octets)	node response too large (more than {} bytes)
+lecture sur {} interrompue : {}	read on {} interrupted: {}
+{} : réponse trop grosse ou trop lente	{}: response too large or too slow
+API Proxmox {} {} : réponse trop grosse ou trop lente	Proxmox API {} {}: response too large or too slow
+API Proxmox {} {} : réponse compressée refusée	Proxmox API {} {}: compressed response rejected
+(journal tronqué : {} derniers octets sur {})	(log truncated: last {} bytes of {})
+(journal trop long : lecture arrêtée à {} octets, début omis)	(log too long: reading stopped at {} bytes, beginning omitted)
+transfert arrêté : le nœud ne répond plus	transfer stopped: the node no longer responds
+noms du réseau de test invalides	invalid test network names
+VM Windows préparée par une version précédente de kigrate : relancer « Préparer l'invité »	Windows VM prepared by an earlier version of kigrate: run "Prepare guest" again
+réponse trop lente	response too slow
+réponse trop grosse	response too large
+lecture sur {} : le nœud envoie plus que les zones demandées	read on {}: the node sends more than the requested areas
+action inconnue : {}	unknown action: {}
+{} ; rétention {} ; phrase de passe changée	{}; retention {}; passphrase changed
+{} ; rétention {} ; mot de passe de la destination changé	{}; retention {}; destination password changed
+{} ; rétention {} ; phrase de passe changée ; mot de passe de la destination changé	{}; retention {}; passphrase changed; destination password changed

@@ -1,0 +1,3 @@
+#!/bin/sh
+# SSH_ASKPASS de kigrate (sshnode.install_key) : le mot de passe root du nœud ne passe que par l'environnement
+printf '%s\n' "$KIGRATE_ASKPASS_SECRET"

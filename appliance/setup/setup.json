@@ -1,0 +1,9 @@
+{
+ "appli": "kigrate",
+ "label": "KIGRATE",
+ "logo": [
+  "../../docs/logo/kigrate-icone.svg",
+  "../../docs/logo/kigrate-clair.svg",
+  "../../docs/logo/kigrate-sombre.svg"
+ ]
+}
