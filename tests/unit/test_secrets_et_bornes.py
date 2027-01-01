@@ -639,7 +639,7 @@ def test_noms_relus_en_base(monkeypatch):
 
 
 @pytest.mark.skipif(subprocess.run(['unshare', '-rnm', 'sh', '-c', 'mount -t tmpfs t /run && mount -t sysfs s /sys && ip link add kgt0 type bridge'],
-                                   capture_output=True).returncode != 0, reason='espaces de noms sans privilège indisponibles')
+                                   capture_output=True, timeout=60).returncode != 0, reason='espaces de noms sans privilège indisponibles')
 def test_reseau_de_test_sans_acces_au_noeud(monkeypatch, tmp_path):
     """Les commandes du nœud, jouées dans un espace de noms jetable : la VM de test ne joint le nœud ni en IPv6 ni en IPv4."""
     p, vu = commandes(monkeypatch)
