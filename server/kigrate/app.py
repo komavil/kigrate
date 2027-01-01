@@ -74,7 +74,7 @@ def health(request: Request):
 # ============================================================================================== premier démarrage
 # Le compte, la connexion et l'assistant viennent du socle (ksocle.admin). Propre à kigrate : l'étape « sauvegarde planifiée »
 # (compte déjà créé) et la restauration d'une sauvegarde au lieu de créer un compte. Ces routes sont publiques : chacune exige
-# la session ouverte par le code d'enrôlement de la console.
+# la session ouverte par le code de premier accès de la console.
 class AppBackupSettingsIn(BaseModel):
     settings: dict = Field(default_factory=dict)
     destination_password: str | None = Field(None, max_length=500)
@@ -646,7 +646,7 @@ def appbackup_restore(b: AppBackupRestoreIn, request: Request, u: Identite = USE
 
 
 # ---------------------------------------------------------------------------------------------- assistant : restaurer
-# Premier démarrage sans compte : le code d'enrôlement (console de la VM) ouvre la session de l'assistant, qui peut
+# Premier démarrage sans compte : le code de premier accès (console de la VM) ouvre la session de l'assistant, qui peut
 # restaurer une sauvegarde au lieu de créer un compte (le compte restauré sert ensuite à se connecter).
 class SetupRestoreIn(BaseModel):
     session: str = Field(max_length=64)

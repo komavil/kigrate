@@ -452,7 +452,7 @@ def test_assistant_premier_demarrage_restaure(propre):
     nom, _ = sauver()
     contenu = open(sauvegarde.chemin_local(nom), 'rb').read()
     attendu = photo()
-    # appliance neuve : plus rien, code d'enrôlement sur la console
+    # appliance neuve : plus rien, code de premier accès sur la console
     for t in TABLES:
         db.x(f'DELETE FROM {t}')
     db.x('DELETE FROM secret')

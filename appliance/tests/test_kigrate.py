@@ -45,6 +45,12 @@ def test_une_operation_du_moteur_a_son_travail():
     from kigrate import jobs
     assert set(jobs.TRAVAUX.values()) <= {*ks.MIGRATION, 'sauvegarde'}
     assert D.travaux['bascule'].duree is None and D.travaux['retour'].duree is None
+    assert D.intouchables == ('bascule', 'retour', 'restauration')
+
+
+def test_bascule_intouchable_plus_longtemps_que_ses_etapes_muettes():
+    from ksocle.appliance import voie
+    assert voie.INTOUCHABLE_MAX >= ks.SANS_AVANCE
 
 
 @pytest.mark.parametrize('vus, disques, complet, attendu', [

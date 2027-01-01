@@ -15,3 +15,5 @@ First public version.
 - **Updates** from the interface
 - **Theme**: light or dark
 - **Languages**: English, French
+- **Cutover and restore** never interrupted by a requested restart
+- **Console**: short home screen, one language at a time

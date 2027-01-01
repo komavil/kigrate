@@ -15,7 +15,7 @@ Contenu (sous data/ dans l'archive) :
 - var/outils/ : outils invités Windows déposés (virtio-win-guest-tools.exe), option « outils » (oui par défaut).
 Non sauvegardé : identité réseau de la VM (nom d'hôte, adresse : propriétés OVF), état du premier démarrage, fichiers
 .kbak locaux, clé de signature des sessions (qui avait la sauvegarde et sa phrase forgeait un cookie de session
-administrateur) et code d'enrôlement (EXCLUS_SECRETS).
+administrateur) et code de premier accès (EXCLUS_SECRETS).
 
 Restauration : refusée pendant une opération du moteur ; état courant sauvegardé d'abord (fichier
 « avant-restauration » local) ; base, clé maîtresse, clé SSH, outils remis ; certificat remis dans l'image Docker seulement, s'il couvre
@@ -49,7 +49,7 @@ K_REGLAGES = 'appbackup'
 K_ETAT = 'appbackup-etat'
 K_JOURNAL = 'appbackup-journal'
 K_PREMIER = 'appbackup-premier'        # proposition du premier démarrage faite (restaurer / planifier)
-# secrets de cette machine, jamais sauvegardés ni remplacés : clé de signature des cookies de session, code d'enrôlement ;
+# secrets de cette machine, jamais sauvegardés ni remplacés : clé de signature des cookies de session, code de premier accès ;
 # les versions jusqu'à 0.5.1 gardaient les leurs dans la table `secret`, retirés de la copie de la base
 MDP_A_RESSAISIR = 'La destination a changé : ressaisissez son mot de passe, ou effacez-le.'
 EXCLUS_SECRETS = ('session.key', 'enroll-code')

@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """Compte administrateur unique (règle commune des appliances), porté par le socle (ksocle.admin) : connexion par mot de passe,
-double authentification facultative, premier accès par code d'enrôlement, compte des propriétés OVF, secours de la console."""
+double authentification facultative, premier accès par code de premier accès, compte des propriétés OVF, secours de la console."""
 import re
 
 import pytest

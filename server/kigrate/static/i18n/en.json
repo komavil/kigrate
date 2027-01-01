@@ -93,7 +93,7 @@
 "Clé d'hôte SSH": "SSH host key",
 "Clé d'hôte SSH :": "SSH host key:",
 "Cocher des VM, un dossier ou un pool de ressources à gauche.": "Tick VMs, a folder or a resource pool on the left.",
-"Code d'enrôlement": "Enrolment code",
+"Code de premier accès": "First access code",
 "Code source": "Source code",
 "Code à 6 chiffres affiché par l'application": "6-digit code shown by the app",
 "Code à 6 chiffres d'une application d'authentification, demandé après le mot de passe. Il s'active et se retire dans Mon compte.": "6-digit code from an authenticator app, asked after the password. Turn it on or off in My account.",

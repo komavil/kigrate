@@ -62,6 +62,7 @@ declarer(
              'sauvegarde': Travail('sauvegarde de l\'application en cours', 'application backup in progress', SANS_AVANCE),
              'rapatriement': Travail('rapatriement d\'une sauvegarde en cours', 'backup file retrieval in progress', SANS_AVANCE),
              'envoi': Travail('réception d\'un fichier en cours', 'file upload in progress', 900)},
+    intouchables=('bascule', 'retour', 'restauration'),      # sans durée déclarée : 4 h sans avancer (ksocle), comme SANS_AVANCE
     occupe=occupe,
     assouplir={
         'PrivateDevices': ('no', 'disques des VM sources rattachés à chaud, lus et écrits par /dev/disk/by-id'),

@@ -23,7 +23,7 @@ UNITES="$(kigrate-ctl unites /etc/systemd/system)"
 systemctl enable $UNITES nftables.service
 chown root:root /etc/systemd/system/kigrate*
 chmod 644 /etc/systemd/system/kigrate*.service /etc/systemd/system/kigrate*.path /etc/systemd/system/kigrate*.timer
-# bannière : /etc/issue minimal, le détail (adresse, empreinte, compte, code d'enrôlement, secours) est écrit par
+# bannière : /etc/issue minimal, le détail (adresse, empreinte, compte, code de premier accès, secours) est écrit par
 # kigrate-premier dans /etc/issue.d/kigrate.issue
 # sans numéro de version : /etc n'est pas remplacé par la voie « services », un fichier changé ici l'écarterait à chaque version
 printf '\nkigrate \\l\n' > /etc/issue
