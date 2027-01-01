@@ -84,6 +84,12 @@ def test_ovf_second_controleur():
     assert 'vmw_pvscsi' in (APPLIANCE / 'configurer-systeme.sh').read_text()
 
 
+def test_pvscsi_exige_en_amd64_seulement():
+    b, c = ((APPLIANCE / f).read_text().splitlines() for f in ('build-appli.sh', 'configurer-systeme.sh'))
+    assert [l for l in b if 'modinfo' in l and 'vmw_pvscsi' in l][0].startswith('[ "$ARCH" != amd64 ] || ')
+    assert [l for l in c if "'vmw_pvscsi" in l][0].startswith('[ "$(dpkg --print-architecture)" != amd64 ] || ')
+
+
 def test_image():
     b = (APPLIANCE / 'build-appli.sh').read_text()
     assert 'python3-pyvmomi' in b and 'openssh-client' in b and 'KIGRATE_DONNEES=$d' in b and '/usr/lib/kigrate/askpass' in b

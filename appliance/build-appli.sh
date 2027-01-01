@@ -220,8 +220,8 @@ done
 # aucun exécutable setuid ajouté au socle
 SUID="$(find "$C/haut" -xdev -type f -perm /6000 2>/dev/null || true)"
 [ -z "$SUID" ] || { echo "exécutable setuid ajouté : $SUID" >&2; exit 1; }
-# le noyau du socle porte le contrôleur des disques rattachés à chaud
-chroot "$R" sh -c 'modinfo -k "$(ls /lib/modules | sort -V | tail -1)" vmw_pvscsi >/dev/null' || { echo "socle : module vmw_pvscsi absent" >&2; exit 1; }
+# le noyau du socle porte le contrôleur des disques rattachés à chaud (VMware : amd64 seulement)
+[ "$ARCH" != amd64 ] || chroot "$R" sh -c 'modinfo -k "$(ls /lib/modules | sort -V | tail -1)" vmw_pvscsi >/dev/null' || { echo "socle : module vmw_pvscsi absent" >&2; exit 1; }
 # durcissement du service (jamais affaibli sans le voir ici ; écarts et leurs raisons : appliance/kigrate_socle)
 for l in NoNewPrivileges=yes ProtectSystem=strict CapabilityBoundingSet= AmbientCapabilities= \
          "NoExecPaths=/ -/usr/lib/klibc" PrivateTmp=yes RestrictSUIDSGID=yes SystemCallFilter=@system-service MemoryDenyWriteExecute=yes \
