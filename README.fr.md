@@ -8,6 +8,10 @@
 **Passe vos VM de VMware à Proxmox VE**, avec une coupure courte et un retour possible.
 Version 0.0.1-alpha. *[English](README.md)*
 
+| Migrations | Plateformes |
+|---|---|
+| ![Migrations](docs/images/migrations-fr-dark.png) | ![Plateformes](docs/images/platforms-fr-dark.png) |
+
 ## Installation
 
 [Dernière version](https://github.com/komavil/kigrate/releases)

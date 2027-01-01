@@ -59,9 +59,9 @@ def donnees():
         db.x('INSERT INTO endpoint VALUES (?,?,?,?,?,?,?,?)', (f'e{i}', genre, nom, hote, compte, ':'.join(['A1', 'B2', 'C3', 'D4'] * 8),
                                                               json.dumps({'node': 'pve-lyon'} if genre == 'proxmox' else {}), t - 86400))
     options = {'method': 'kigrate', 'rpo_minutes': 15, 'reverse': True, 'tier_delay_s': 60, 'checks': {'rdp': True, 'https': True, 'tcp': []},
-               'guest_user': 'administrateur'}
-    db.x('INSERT INTO plan VALUES (?,?,?,?,?,?,?,?,?)', ('p1', 'applications métier', 'e0', 'e2', 'kigrate', json.dumps(options), 'prêt', t - 80000, t))
-    db.x('INSERT INTO plan VALUES (?,?,?,?,?,?,?,?,?)', ('p2', 'serveurs web', 'e0', 'e1', 'vmotion', json.dumps({**options, 'method': 'vmotion'}), 'prêt', t - 70000, t))
+               'guest_user': 'administrator'}
+    db.x('INSERT INTO plan VALUES (?,?,?,?,?,?,?,?,?)', ('p1', 'erp-production', 'e0', 'e2', 'kigrate', json.dumps(options), 'prêt', t - 80000, t))
+    db.x('INSERT INTO plan VALUES (?,?,?,?,?,?,?,?,?)', ('p2', 'web-servers', 'e0', 'e1', 'vmotion', json.dumps({**options, 'method': 'vmotion'}), 'prêt', t - 70000, t))
     cible = {'vmid': 120, 'name': 'compta-01', 'node': 'pve-lyon', 'os': 'Windows Server 2022', 'bus': 'scsi', 'prepared': t - 7000,
              'disks': [{'label': 'Disque 1', 'capacity': 80 * 2**30, 'volid': 'local-zfs:vm-120-disk-0'}],
              'network': [{'mac': '00:50:56:00:00:01', 'ipv4': [{'ip': '192.0.2.21', 'prefix': 24}], 'gateway': '192.0.2.254'}]}
