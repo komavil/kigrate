@@ -6,6 +6,7 @@ import os
 import time
 
 import pytest
+from anyio.from_thread import start_blocking_portal
 from ksocle import coupure as kcoupure
 
 from kigrate import cli, config, db, sauvegarde
@@ -38,7 +39,11 @@ def deux(monkeypatch, client):
     monkeypatch.setattr(cve, 'release_systeme', lambda *a: 'trixie')
     s = client.socle.securite
     monkeypatch.setattr(s.client, 'telecharger', lambda *a, **k: pytest.fail('accès réseau sans accord'))
-    return s
+    # une seule boucle pour toutes les requêtes, comme le service : sinon le contrôle lancé en tâche de fond est annulé
+    # avec la boucle de la requête d'import
+    with start_blocking_portal() as client.portal:
+        yield s
+    client.portal = None
 
 
 def attendre(s):

@@ -5,11 +5,14 @@ fichiers propriété de root, étiquettes d'appliance), empreinte contrôlée à
 HTTPS épinglée avant tout envoi (vsphere.https_epingle). Aucun vCenter, aucun nœud : tout est local."""
 import io
 import os
+import stat
 import struct
 import subprocess
 import sys
 import threading
 import zlib
+from contextlib import nullcontext
+from types import SimpleNamespace
 
 import pytest
 from test_secrets_et_bornes import certificat, serveur  # noqa: F401 - serveurs TLS locaux
@@ -93,7 +96,7 @@ def test_agent_zones_validees():
             agent._zones(bad, 100)
 
 
-def test_agent_refuse_des_fichiers_modifiables_par_le_compte(tmp_path):
+def test_agent_refuse_des_fichiers_modifiables_par_le_compte(tmp_path, monkeypatch):
     """B2 / S-7 / K4 : exécuté en root, l'agent refuse un fichier qui n'appartient pas à root ou modifiable par le
     groupe ou les autres (sinon le compte SSH deviendrait root en modifiant flux.py)."""
     f = tmp_path / 'flux.py'
@@ -105,7 +108,12 @@ def test_agent_refuse_des_fichiers_modifiables_par_le_compte(tmp_path):
     os.chmod(f, 0o666)
     with pytest.raises(SystemExit, match='appartenir à root'):
         agent._proprietes_sures([str(f)])
-    agent._proprietes_sures(['/usr'])                  # root, 0755
+    # propriétaire simulé : le vrai root n'est pas visible dans un espace de noms d'utilisateurs (conteneur sans privilège)
+    for uid, mode, refuse in ((0, 0o644, False), (0, 0o755, False), (0, 0o664, True), (0, 0o646, True), (1000, 0o644, True)):
+        vu = SimpleNamespace(st_uid=uid, st_mode=stat.S_IFREG | mode)
+        with monkeypatch.context() as m, pytest.raises(SystemExit, match='appartenir à root') if refuse else nullcontext():
+            m.setattr(agent.os, 'stat', lambda c, v=vu: v)
+            agent._proprietes_sures(['/usr/x'])
 
 
 def test_agent_refuse_un_disque_d_appliance(monkeypatch, tmp_path):
