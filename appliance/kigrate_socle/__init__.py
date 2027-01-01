@@ -66,7 +66,7 @@ declarer(
     assouplir={
         'PrivateDevices': ('no', 'disques des VM sources rattachés à chaud, lus et écrits par /dev/disk/by-id'),
         'ProtectKernelTunables': ('no', '/sys inscriptible : recherche et retrait des disques rattachés à chaud'),
-        'ExecPaths': ('/usr/bin /usr/sbin /usr/lib /lib /lib64', 'ssh, sshpass, sftp, smbclient, ping, lsblk, blkid et scripts '
+        'ExecPaths': ('/usr/bin /usr/sbin /usr/lib /lib -/lib64', 'ssh, sshpass, sftp, smbclient, ping, lsblk, blkid et scripts '
                       'd\'avant et d\'après bascule écrits par l\'administrateur'),
         'TasksMax': ('4096', 'une connexion ssh et ses fils par disque copié'),
         'LimitNOFILE': ('65536', 'disques, connexions ssh et tubes des copies en parallèle')})
