@@ -5,6 +5,8 @@
   </picture>
 </h1>
 
+**by [Komavil](https://komavil.eu)** · [GitHub](https://github.com/komavil) · [YouTube](https://www.youtube.com/@komavil)
+
 **Moves your VMs from VMware to Proxmox VE**, with a short downtime and a way back.
 Version 0.0.1-alpha. *[Français](README.fr.md)*
 
